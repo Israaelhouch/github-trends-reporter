@@ -1,58 +1,59 @@
-# GitHub Trends — Machine Learning (2026-11-23)
+# GitHub Trends — Machine Learning (2026-11-30)
 
-**200** repos tracked · **2,642,707** total ★ · **+2,657** ★ since 2026-11-16
+**200** repos tracked · **2,645,301** total ★ · **+2,594** ★ since 2026-11-23
 
-## 🤖 AI summary: TensorFlow and Transformers Lead in Star Growth, with New ML Projects Emerging
+## 🤖 AI summary: Machine Learning Repository Activity Shows Growth in Python and Jupyter Notebooks
 
-TensorFlow and Transformers have gained the most stars, with TensorFlow gaining 111 stars and Transformers gaining 238 stars. New projects like 'spam-mail-detector-ml' and 'decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials' are also gaining traction.
+In the last week, the machine learning repository activity has seen notable growth, with Python and Jupyter Notebooks repositories gaining the most stars. The repository 'anbeime/skill' has gained 210 stars, while 'tensorflow/tensorflow' has gained 194 stars. The recent creation of 'herreirasaint/machine-learning-signal-finder' and 'CristianHilerio25/spam-mail-detector-ml' also indicates a rising interest in machine learning applications.
 
-**Key themes:** TensorFlow · Transformers · Machine Learning Projects
+**Key themes:** Machine Learning Repository Activity · Python · Jupyter Notebooks · Recent Creation · Star Growth
 
 | Repository | Category | Why it matters |
 |---|---|---|
-| [huggingface/transformers](https://github.com/huggingface/transformers) | LLMs & Agents | Leading framework for state-of-the-art machine learning models |
-| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | Frameworks & Libraries | Open-source machine learning framework for everyone |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Learning Resources | 12-week machine learning course |
-| [frandymbangwei-ux/spam-mail-detector-ml](https://github.com/frandymbangwei-ux/spam-mail-detector-ml) | Other | Machine learning spam email detection project |
-| [AntonSeveri803525/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/AntonSeveri803525/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) | MLOps & Infrastructure | Hardening machine learning infrastructure |
-| [shinchxn/form2fact](https://github.com/shinchxn/form2fact) | Learning Resources | AI-powered document verification platform |
+| [anbeime/skill](https://github.com/anbeime/skill) | Learning Resources | A comprehensive repository for machine learning skills, including skill packages and project repositories. |
+| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | LLMs & Agents | A foundational machine learning framework for developers and researchers. |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | Frameworks & Libraries | A powerful toolkit for text, vision, audio, and other machine learning models. |
+| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | NLP & Speech | A comprehensive guide for machine learning in trading. |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Learning Resources | A beginner-friendly machine learning course with 12 weeks of lessons and quizzes. |
+| [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | Frameworks & Libraries | A popular machine learning library in Python. |
+| [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | NLP & Speech | A repository for NLP tasks including language detection and name gender inference. |
 
 <sub>Summary written by the open model `qwen2.5:3b` via Ollama.</sub>
 
 ## 🚀 Fastest growing this week
 
-- [huggingface/transformers](https://github.com/huggingface/transformers) · +238 ★ (+0.1%) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f
-- [anbeime/skill](https://github.com/anbeime/skill) · +214 ★ (+2.2%) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and
-- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) · +186 ★ (+0.2%) — 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all
-- [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) · +172 ★ (+0.8%) — Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.
-- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) · +111 ★ (+0.1%) — An Open Source Machine Learning Framework for Everyone
-- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) · +106 ★ (+0.1%) — 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌
-- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) · +98 ★ (+0.1%) — scikit-learn: machine learning in Python
-- [k4yt3x/video2x](https://github.com/k4yt3x/video2x) · +96 ★ (+0.4%) — A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.
+- [anbeime/skill](https://github.com/anbeime/skill) · +210 ★ (+2.1%) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and
+- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) · +194 ★ (+0.1%) — An Open Source Machine Learning Framework for Everyone
+- [huggingface/transformers](https://github.com/huggingface/transformers) · +166 ★ (+0.1%) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f
+- [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) · +134 ★ (+0.6%) — Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) · +132 ★ (+0.1%) — 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all
+- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) · +104 ★ (+0.1%) — scikit-learn: machine learning in Python
+- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) · +96 ★ (+0.1%) — 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌
+- [k4yt3x/video2x](https://github.com/k4yt3x/video2x) · +94 ★ (+0.4%) — A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.
 
 ## 🌱 Rising newcomers (recently created)
 
-- [frandymbangwei-ux/spam-mail-detector-ml](https://github.com/frandymbangwei-ux/spam-mail-detector-ml) · 154 ★ — Spam Mail Detector ML: Machine Learning Email Classification and Spam Detection
-- [Barry81-666/kaggle-portfolio](https://github.com/Barry81-666/kaggle-portfolio) · 100 ★ — Curated Kaggle projects in computational biology, medical imaging, data science and machine learning.
-- [AntonSeveri803525/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/AntonSeveri803525/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) · 82 ★ — Hardening ephemeral machine-learning infrastructure: Mitigating zero-day card skimming and runaway hourly compute billing across decentraliz
-- [MelissaCroston361308/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/MelissaCroston361308/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) · 82 ★ — Hardening ephemeral machine-learning infrastructure: Mitigating zero-day card skimming and runaway hourly compute billing across decentraliz
-- [ReynaUlses275591/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/ReynaUlses275591/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) · 79 ★ — Hardening ephemeral machine-learning infrastructure: Mitigating zero-day card skimming and runaway hourly compute billing across decentraliz
-- [stmorgenstern/diff-soup](https://github.com/stmorgenstern/diff-soup) · 55 ★ — Multiphysics modeling, differentiable simulation, and physically-constrained machine learning in JAX using GPU-accelerated stiff solvers wit
-- [shinchxn/form2fact](https://github.com/shinchxn/form2fact) · 45 ★ — Form2Fact is an AI-powered document verification platform that extracts and compares information across institutional documents, identifies 
+- [herreirasaint/machine-learning-signal-finder](https://github.com/herreirasaint/machine-learning-signal-finder) · 212 ★ — Community-Driven Machine Learning Signal Finder for Discord and Telegram
+- [CristianHilerio25/spam-mail-detector-ml](https://github.com/CristianHilerio25/spam-mail-detector-ml) · 212 ★ — Machine Learning Spam Mail Detection Engine for Desktop Deployment
+- [realfire1/topaz-mask-ai](https://github.com/realfire1/topaz-mask-ai) · 151 ★ — Topaz Mask Ai: AI-assisted image masking tool for Windows 10/11, with trimap-based selection, machine learning edge detection, brush refinem
+- [AntonSeveri803525/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/AntonSeveri803525/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) · 116 ★ — Hardening ephemeral machine-learning infrastructure: Mitigating zero-day card skimming and runaway hourly compute billing across decentraliz
+- [MelissaCroston361308/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/MelissaCroston361308/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) · 115 ★ — Hardening ephemeral machine-learning infrastructure: Mitigating zero-day card skimming and runaway hourly compute billing across decentraliz
+- [ReynaUlses275591/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials](https://github.com/ReynaUlses275591/decoupling-ephemeral-cloud-gpu-clusters-from-retained-credentials) · 113 ★ — Hardening ephemeral machine-learning infrastructure: Mitigating zero-day card skimming and runaway hourly compute billing across decentraliz
 - [paturu2529/Rainfall-Prediction-Using-Machine-Learning](https://github.com/paturu2529/Rainfall-Prediction-Using-Machine-Learning) · 31 ★ — Rainfall prediction using Machine Learning and Python
+- [pangaea12/calories_prediction_project](https://github.com/pangaea12/calories_prediction_project) · 31 ★ — Calories Burnt Prediction is a Machine Learning project that estimates calories burned during workouts using personal and exercise-related d
 
 ## ⭐ All-time top repositories
 
-- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) · 201,685 ★ — An Open Source Machine Learning Framework for Everyone
-- [huggingface/transformers](https://github.com/huggingface/transformers) · 169,271 ★ — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f
-- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) · 92,425 ★ — 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all
-- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) · 84,735 ★ — 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · 74,894 ★ — A curated list of awesome Machine Learning frameworks, libraries and software.
-- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) · 68,296 ★ — scikit-learn: machine learning in Python
-- [gradio-app/gradio](https://github.com/gradio-app/gradio) · 44,127 ★ — Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!
-- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) · 37,862 ★ — 500 AI Machine learning Deep learning Computer vision NLP Projects with code
-- [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) · 34,907 ★ — Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.
-- [lutzroeder/netron](https://github.com/lutzroeder/netron) · 33,719 ★ — Visualizer for neural network, deep learning and machine learning models
+- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) · 201,879 ★ — An Open Source Machine Learning Framework for Everyone
+- [huggingface/transformers](https://github.com/huggingface/transformers) · 169,437 ★ — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) · 92,557 ★ — 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all
+- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) · 84,831 ★ — 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · 74,944 ★ — A curated list of awesome Machine Learning frameworks, libraries and software.
+- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) · 68,400 ★ — scikit-learn: machine learning in Python
+- [gradio-app/gradio](https://github.com/gradio-app/gradio) · 44,201 ★ — Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!
+- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) · 37,955 ★ — 500 AI Machine learning Deep learning Computer vision NLP Projects with code
+- [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) · 34,937 ★ — Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.
+- [lutzroeder/netron](https://github.com/lutzroeder/netron) · 33,750 ★ — Visualizer for neural network, deep learning and machine learning models
 
 ## 🏷️ Languages
 
